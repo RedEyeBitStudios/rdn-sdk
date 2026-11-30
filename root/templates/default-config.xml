@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+    <engine>
+        <boot>
+            <log_file value="0">
+                <valid>0</valid>
+                <valid>1</valid>
+            </log_file>
+            <graphics>
+                <force_hardware value="0">
+                    <valid>0</valid>
+                    <valid>1</valid>
+                </force_hardware>
+                <offscreen value="0">
+                    <valid>0</valid>
+                    <valid>1</valid>
+                </offscreen>
+                <force_backend value="0">
+                    <valid>0</valid>
+                    <valid>1</valid>
+                </force_backend>
+                <allow_debug value="1">
+                    <valid>0</valid>
+                    <valid>1</valid>
+                </allow_debug>
+                <pipeline_graph_verbose value="1">
+                    <valid>0</valid>
+                    <valid>1</valid>
+                </pipeline_graph_verbose>
+            </graphics>
+        </boot>
+        <common>
+
+        </common>
+    </engine>
+</root>
